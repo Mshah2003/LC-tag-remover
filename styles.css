@@ -1,0 +1,29 @@
+/* Hide all difficulty-related elements */
+[class*="sd-easy"],
+[class*="sd-medium"],
+[class*="sd-hard"],
+[class*="difficulty-easy"],
+[class*="difficulty-medium"],
+[class*="difficulty-hard"],
+[class*="diff-easy"],
+[class*="diff-medium"],
+[class*="diff-hard"],
+[class*="text-difficulty"],
+[data-difficulty],
+[data-difficulty-hidden="true"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+div[role="columnheader"]:has([class*="difficulty"]) {
+  display: none !important;
+}
+
+div[role="cell"]:has([class*="difficulty"]) {
+  display: none !important;
+}
